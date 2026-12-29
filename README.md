@@ -20,7 +20,7 @@ Settings and progress are not saved after power off.
 ## Frame rate
 Capped at 30 fps. Each portal view is captured at 128x128 on its own hardware frame.
 With two portals on screen they take turns, so each view refreshes at 15 Hz.
-Tested only in the DeSmuME emulator, which does not reproduce real DS CPU timing.
+Tested in the DeSmuME emulator, And R4 Card in a DS Phat
 
 ## Differences from Portal64
 - Working: walking, jumping, both portals with momentum, see-through views, crates, buttons,
@@ -30,7 +30,7 @@ Tested only in the DeSmuME emulator, which does not reproduce real DS CPU timing
   cutscenes, dialogue, sound, saving, animated models.
   Use Load Game to skip a chamber that needs one of these.
 - Doors that relied on unported triggers open when you walk up to them.
-- No Valve textures or sounds are included. Surfaces use simple generated textures
+- No Valve textures or sounds are included. Surfaces use simple textures
   (light = takes portals, dark = does not).
 
 ## Build
