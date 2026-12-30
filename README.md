@@ -29,7 +29,7 @@ portals (they show as solid discs and still teleport).
 ## Frame rate
 Capped at 30 fps. Each portal view is captured at 128x128 on its own hardware frame.
 With two portals on screen they take turns, so each view refreshes at 15 Hz.
-Tested only in the DeSmuME emulator, which does not reproduce real DS CPU timing.
+Tested only in the DeSmuME emulator, And DS Phat.
 
 ## Differences from Portal64
 - Working: walking, jumping, both portals with momentum, see-through views, crates, buttons,
